@@ -219,5 +219,6 @@ self_handbook_utilised → support_callback
 ## Morning fault queue page
 > Build a Streamlit page that reads the classify.py sorting script and my service slots schedule.xlsx, shows a count bar, and lists the queue sorted safety_urgent, then soon, then routine, with the earliest received_at first inside each tag.
 > python -m streamlit run app.py
+> <img width="693" height="244" alt="image" src="https://github.com/user-attachments/assets/48b14215-aeb1-4133-9fd8-eeeabf1544a7" />
 ><img width="943" height="148" alt="image" src="https://github.com/user-attachments/assets/62a1b0e4-fc7f-4432-bf8c-98115e083659" />
-
+> MSG-10309 (shown as MSG-10302 on the page) was tagged safety_urgent and sits in the safety_urgent block with a same-day slot, which is Lauren's Tahoe message. It was classified as 'safety_urgent' as in her message the phrases 'faint grinding' and 'pedal goes further down'are mentioned. These two phrases are what triggered safety_urgent, even though Lauren's tone is calm and there's no alert code.
