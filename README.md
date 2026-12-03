@@ -215,3 +215,9 @@ The idea is to diagnose remotely first and escalate only if the issue continues.
 87 messages, 2–3 sharing each slot.
 self_handbook_utilised → support_callback
 25 messages, 2 sharing each slot.
+
+## Morning fault queue page
+> Build a Streamlit page that reads the classify.py sorting script and my service slots schedule.xlsx, shows a count bar, and lists the queue sorted safety_urgent, then soon, then routine, with the earliest received_at first inside each tag.
+> python -m streamlit run app.py
+><img width="943" height="148" alt="image" src="https://github.com/user-attachments/assets/62a1b0e4-fc7f-4432-bf8c-98115e083659" />
+
